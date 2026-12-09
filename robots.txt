@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+
+# 기관 로고는 검색 대표 그림으로 쓰이지 않게(화면에는 그대로 보임)
+User-agent: Googlebot-Image
+Disallow: /assets/img/logo_
+
 Sitemap: https://the-greta.com/sitemap.xml
