@@ -12,3 +12,6 @@ html[lang="en"] :is(h1,h2,h3){letter-spacing:-0.02em}
 .nrow .ntt{min-width:0}
 .nout .nlang{display:block;margin-top:2px;font-size:.85em;font-weight:400;color:var(--smut)}
 @media(min-width:820px){.nrow .nout{text-align:right}}
+li.rli.rg .rg-n{display:block;min-height:2.7em;font-size:13.5px;font-weight:600;line-height:1.35;text-align:center;color:var(--ink);word-break:keep-all;overflow-wrap:break-word}
+li.rli.rg .rg-n+.rg-y{margin-top:-4px}
+@media(max-width:760px){li.rli.rg .rg-n{font-size:12.5px}}
